@@ -6,6 +6,15 @@
 
 I build data warehouses, reporting models and planning tools for finance and operations teams, and lead the delivery of business apps and system integrations. I have 20+ years of experience across pharmaceuticals, retail and quick-service restaurants in the Middle East and Africa.
 
+## Featured project
+
+**[Retail Data Warehouse Portfolio](https://github.com/ahmadano78/retail-data-warehouse-portfolio)**: two data warehouses I built for an international retail group.
+
+- **[Multi-country retail sales](https://github.com/ahmadano78/retail-data-warehouse-portfolio/blob/main/projects/01-retail-sales-warehouse/README.md):** sales, customers, visitors, baskets and budgets for three countries in one model
+- **[FIFO inventory aging](https://github.com/ahmadano78/retail-data-warehouse-portfolio/blob/main/projects/02-inventory-aging-warehouse/README.md):** how old the stock is and what it is worth
+
+It includes the architecture, data models, business rules and a SQL demo you can run on synthetic data.
+
 ## What I work on
 
 - **Data warehousing:** dimensional modelling, ETL, SQL Server, Analysis Services
@@ -23,7 +32,7 @@ I build data warehouses, reporting models and planning tools for finance and ope
 - **Mobile ordering app:** in-store orders feeding back-office collection and delivery planning
 - **Sales force tracking app:** a tracking tool for field sales teams
 
-Most of my work is for clients and employers, so those repositories are private.
+Most of my other work is for clients and employers, so those repositories are private.
 
 ## Education and certifications
 
