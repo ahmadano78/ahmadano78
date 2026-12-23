@@ -2,6 +2,8 @@
 
 **BI and Data Science Manager** in Amman, Jordan
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ahmad-hammad-914a8830/)
+
 I build data warehouses, reporting models and planning tools for finance and operations teams, and lead the delivery of business apps and system integrations. I have 20+ years of experience across pharmaceuticals, retail and quick-service restaurants in the Middle East and Africa.
 
 ## What I work on
